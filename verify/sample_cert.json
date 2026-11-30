@@ -1,0 +1,15 @@
+{
+  "cert_version": "1.1",
+  "type": "AT1_ERASURE_CERT/1.1",
+  "subject_id": "demo-subject-000123",
+  "erased_at": "2026-11-30T12:00:00Z",
+  "erase_mode": "crypto",
+  "record_groups_erased": 3,
+  "archive_hash_before": "232a0d63c7db8bfbfafe6f7299863a0cfa812572a88c320abbab19798e49d0fe",
+  "archive_hash_after": "232a0d63c7db8bfbfafe6f7299863a0cfa812572a88c320abbab19798e49d0fe",
+  "key_destruction_proof": "60bc792383367d928723c7f897ccec44a3ad313cb32b544d7babadae4e2cf3a5",
+  "issuer": "The Silver Crown Group LLC (demonstration issuer)",
+  "issuer_key": "d05d8ab2b90d4bdfbcdba20f25e3a88c3cb1ce9d85cc39e712c24afc395531ae",
+  "archive_instance": "demo-prod-eu-1",
+  "signature": "2faa8f79b2515021567935d5119faa5735130ce14de18b702c35e042b1394dce787e3bd68730cd7d00912343e3b07c68d81ab4277f0b74443135760b5b491e02"
+}
